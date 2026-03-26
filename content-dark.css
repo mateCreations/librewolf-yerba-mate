@@ -1,0 +1,7 @@
+/* Yerba Mate — LibreWolf content dark */
+
+@-moz-document url("about:blank"),
+               url("about:newtab"),
+               url("about:home") {
+  html, body { background-color: #1c1e13 !important; color: #dce0d9 !important; }
+}

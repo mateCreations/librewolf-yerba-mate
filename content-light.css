@@ -1,0 +1,13 @@
+/* Tererê — LibreWolf content light */
+
+@-moz-document url("about:blank"),
+               url("about:newtab"),
+               url("about:home") {
+  html, body { background-color: #fbf1c7 !important; color: #3c3836 !important; }
+}
+
+@-moz-document url-prefix("http://"),
+               url-prefix("https://") {
+  /* Sem !important: sites com background próprio não são afetados */
+  :root, html { background-color: #fbf1c7; }
+}
